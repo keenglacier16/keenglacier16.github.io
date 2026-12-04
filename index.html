@@ -1,0 +1,1220 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>魔车电女4_魔车电女4在线看_魔车电女4高清正版视频平台</title>
+<meta name="description" content="魔车电女4官方网站，专注魔车电女4系列原创高清视频内容，为创作者与观众搭建值得信赖的在线观看与内容生态平台。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23101828'/%3E%3Cpath d='M14 40 L26 20 L34 34 L42 24 L50 40 Z' fill='%2300e0a0'/%3E%3Ccircle cx='46' cy='18' r='6' fill='%23ffd166'/%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#0e1420;
+  --bg-soft:#151e2e;
+  --bg-card:#1a2436;
+  --line:rgba(255,255,255,.09);
+  --txt:#e8edf6;
+  --txt-dim:#9aa8bd;
+  --neon:#00e0a0;
+  --neon-2:#3ea6ff;
+  --accent:#ffd166;
+  --danger:#ff5d73;
+  --radius:14px;
+  --head-h:104px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+  background:var(--bg);
+  color:var(--txt);
+  line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+}
+img,svg{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+ul{list-style:none}
+section{scroll-margin-top:calc(var(--head-h) + 16px)}
+
+/* ========== 公告条 + 页头吸顶 ========== */
+.sticky-top{
+  position:sticky;top:0;z-index:100;
+}
+.announce{
+  background:linear-gradient(90deg,#00382b,#0a5c46 40%,#00382b);
+  color:#c9ffe9;
+  font-size:13.5px;
+  padding:8px 0;
+  border-bottom:1px solid rgba(0,224,160,.25);
+}
+.announce .wrap{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.announce .tag{
+  background:var(--neon);color:#04140e;font-weight:700;
+  padding:1px 8px;border-radius:4px;font-size:12px;letter-spacing:.5px;
+  flex:0 0 auto;
+}
+.announce p{flex:1;min-width:200px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.announce .ann-date{color:#7fe3c4;font-size:12.5px;flex:0 0 auto}
+
+header.site-head{
+  background:rgba(14,20,32,.92);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+  padding:12px 0;
+}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.head-inner{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.brand-mark{
+  width:38px;height:38px;border-radius:10px;
+  background:linear-gradient(135deg,var(--neon),var(--neon-2));
+  display:grid;place-items:center;font-weight:800;color:#06121c;font-size:19px;
+}
+.brand-name{font-size:19px;font-weight:800;letter-spacing:.5px}
+.brand-name small{display:block;font-size:11px;color:var(--txt-dim);font-weight:400;letter-spacing:2px}
+
+nav.main-nav{margin-left:auto}
+nav.main-nav ul{display:flex;gap:4px;flex-wrap:wrap}
+nav.main-nav a{
+  display:block;padding:7px 13px;border-radius:8px;font-size:14.5px;color:var(--txt-dim);
+  transition:.22s;
+}
+nav.main-nav a:hover,nav.main-nav a.active{color:var(--neon);background:rgba(0,224,160,.09)}
+
+.search-box{
+  display:flex;align-items:center;gap:6px;
+  background:var(--bg-soft);border:1px solid var(--line);
+  border-radius:10px;padding:5px 6px 5px 12px;flex:0 0 auto;
+}
+.search-box input{
+  background:none;border:none;outline:none;color:var(--txt);font-size:14px;width:150px;
+}
+.search-box input::placeholder{color:#61708a}
+.search-box button{
+  background:var(--neon);color:#04140e;font-weight:700;font-size:13px;
+  padding:5px 12px;border-radius:7px;transition:.2s;
+}
+.search-box button:hover{filter:brightness(1.1)}
+
+.menu-toggle{display:none;font-size:24px;padding:4px 8px;color:var(--neon)}
+
+/* ========== 通用 ========== */
+h1,h2,h3,h4{line-height:1.35;font-weight:800}
+.sec-head{margin-bottom:26px}
+.sec-head .kicker{
+  color:var(--neon);font-size:12.5px;letter-spacing:3px;font-weight:700;
+  text-transform:uppercase;display:block;margin-bottom:6px;
+}
+.sec-head h2{font-size:clamp(22px,3vw,30px)}
+.sec-head p{color:var(--txt-dim);font-size:14.5px;margin-top:8px;max-width:720px}
+
+.pill{
+  display:inline-block;font-size:12px;padding:2px 9px;border-radius:20px;
+  background:rgba(62,166,255,.14);color:#87c5ff;border:1px solid rgba(62,166,255,.28);
+}
+.pill.green{background:rgba(0,224,160,.12);color:#5ff0c4;border-color:rgba(0,224,160,.3)}
+.pill.gold{background:rgba(255,209,102,.13);color:#ffd166;border-color:rgba(255,209,102,.3)}
+
+.btn{
+  display:inline-flex;align-items:center;gap:7px;
+  padding:10px 20px;border-radius:10px;font-weight:700;font-size:14.5px;
+  transition:.22s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--neon),var(--neon-2));color:#04140e}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(0,224,160,.28)}
+.btn-ghost{border:1px solid var(--line);color:var(--txt);background:rgba(255,255,255,.03)}
+.btn-ghost:hover{border-color:var(--neon);color:var(--neon)}
+
+.avatar{
+  width:48px;height:48px;border-radius:50%;flex:0 0 auto;
+  display:grid;place-items:center;font-weight:800;font-size:18px;color:#06121c;
+}
+.video-thumb{
+  width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;
+  background:var(--bg-soft);
+}
+.card{
+  background:var(--bg-card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:20px;transition:.25s;
+}
+.card:hover{border-color:rgba(0,224,160,.4);transform:translateY(-3px)}
+
+/* ========== 首屏（6:4大幅图文） ========== */
+.hero{padding:56px 0 64px;position:relative;overflow:hidden}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(700px 340px at 88% 0%,rgba(0,224,160,.11),transparent 70%),
+    radial-gradient(560px 320px at 6% 100%,rgba(62,166,255,.1),transparent 70%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;display:grid;grid-template-columns:6fr 4fr;gap:44px;align-items:center;
+}
+.hero-copy h1{
+  font-size:clamp(30px,4.4vw,48px);letter-spacing:-.5px;
+  background:linear-gradient(105deg,#ffffff 20%,#6ff7cd 65%,#7cc6ff 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero-badges{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.hero-lead{
+  color:var(--txt-dim);font-size:16px;margin:18px 0 14px;max-width:640px;
+}
+.hero-intro{
+  font-size:14.5px;color:#b9c5d8;
+  background:rgba(255,255,255,.035);border-left:3px solid var(--neon);
+  padding:14px 16px;border-radius:0 10px 10px 0;margin-bottom:22px;
+}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+.hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;max-width:520px}
+.stat{
+  background:rgba(255,255,255,.035);border:1px solid var(--line);
+  border-radius:12px;padding:12px 14px;
+}
+.stat b{display:block;font-size:23px;color:var(--neon);line-height:1.2}
+.stat span{font-size:12.5px;color:var(--txt-dim)}
+
+.hero-visual{position:relative}
+.hero-visual .frame{
+  border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.12);
+  box-shadow:0 24px 60px rgba(0,0,0,.55);
+  position:relative;
+}
+.hero-visual .frame img{width:100%;aspect-ratio:16/11;object-fit:cover}
+.hero-visual .live-tag{
+  position:absolute;top:14px;left:14px;background:var(--danger);color:#fff;
+  font-size:12px;font-weight:700;padding:3px 10px;border-radius:6px;letter-spacing:1px;
+}
+.hero-visual .play-hint{
+  position:absolute;inset:auto 14px 14px 14px;
+  background:rgba(6,12,20,.72);backdrop-filter:blur(6px);
+  border:1px solid rgba(255,255,255,.14);border-radius:10px;
+  padding:10px 13px;font-size:13px;color:#d7e2f2;
+  display:flex;justify-content:space-between;gap:10px;align-items:center;
+}
+.hero-visual .play-hint span:last-child{color:var(--neon);font-weight:700;white-space:nowrap}
+
+/* ========== 内容索引 / 焦点 ========== */
+.section{padding:52px 0}
+.section.alt{background:var(--bg-soft)}
+.focus-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:26px;align-items:start}
+.focus-main{
+  background:var(--bg-card);border:1px solid var(--line);border-radius:16px;overflow:hidden;
+  transition:.25s;
+}
+.focus-main:hover{border-color:rgba(0,224,160,.42)}
+.focus-main img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.focus-main .body{padding:22px}
+.focus-main h3{font-size:21px;margin-bottom:10px}
+.focus-main p{color:var(--txt-dim);font-size:14.5px}
+.meta-row{
+  display:flex;flex-wrap:wrap;gap:14px;align-items:center;
+  font-size:12.8px;color:var(--txt-dim);margin-top:14px;
+}
+.meta-row .author-mini{display:flex;align-items:center;gap:7px;color:var(--txt)}
+.avatar-xs{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:800;color:#06121c;flex:0 0 auto}
+
+.focus-side{display:flex;flex-direction:column;gap:14px}
+.side-item{
+  display:grid;grid-template-columns:38px 1fr;gap:14px;
+  background:rgba(255,255,255,.03);border:1px solid var(--line);
+  border-radius:12px;padding:14px;transition:.22s;
+}
+.side-item:hover{border-color:rgba(62,166,255,.45);background:rgba(62,166,255,.05)}
+.side-num{
+  font-size:20px;font-weight:800;color:rgba(0,224,160,.55);
+  font-family:Georgia,serif;line-height:1.1;
+}
+.side-item h4{font-size:15px;margin-bottom:5px}
+.side-item p{font-size:13px;color:var(--txt-dim)}
+
+/* ========== 视频列表 ========== */
+.video-list{display:flex;flex-direction:column;gap:16px}
+.video-item{
+  display:grid;grid-template-columns:210px 1fr auto;gap:20px;align-items:center;
+  background:var(--bg-card);border:1px solid var(--line);border-radius:14px;
+  padding:16px;transition:.24s;
+}
+.video-item:hover{border-color:rgba(0,224,160,.4);transform:translateX(4px)}
+.video-item img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px}
+.video-item .v-body h3{font-size:17px;margin-bottom:7px}
+.video-item .v-body p{font-size:13.5px;color:var(--txt-dim);margin-bottom:10px}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+.tag-chip{
+  font-size:11.5px;padding:2px 9px;border-radius:20px;
+  background:rgba(255,255,255,.06);border:1px solid var(--line);color:#a9b7cb;
+}
+.v-actions{display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.act-btn{
+  display:inline-flex;align-items:center;gap:6px;
+  font-size:12.8px;padding:6px 12px;border-radius:20px;
+  border:1px solid var(--line);color:var(--txt-dim);transition:.2s;white-space:nowrap;
+}
+.act-btn:hover{border-color:var(--neon);color:var(--neon)}
+.act-btn.on{background:rgba(0,224,160,.15);border-color:rgba(0,224,160,.5);color:var(--neon)}
+.act-btn.heart.on{background:rgba(255,93,115,.15);border-color:rgba(255,93,115,.5);color:var(--danger)}
+
+/* ========== 专题 ========== */
+.topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.topic-card{
+  background:linear-gradient(160deg,rgba(0,224,160,.08),rgba(62,166,255,.06));
+  border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;
+  transition:.24s;
+}
+.topic-card:hover{border-color:rgba(0,224,160,.45);transform:translateY(-4px)}
+.topic-card img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;margin-bottom:14px}
+.topic-card h3{font-size:17px;margin-bottom:8px}
+.topic-card>p{font-size:13.4px;color:var(--txt-dim);margin-bottom:12px}
+.topic-list{margin-top:auto;display:flex;flex-direction:column;gap:7px}
+.topic-list li{
+  font-size:13px;color:#b9c5d8;padding-left:14px;position:relative;
+}
+.topic-list li::before{
+  content:"";position:absolute;left:0;top:9px;width:6px;height:6px;border-radius:50%;
+  background:var(--neon-2);
+}
+.topic-status{
+  display:inline-block;font-size:11.5px;color:var(--accent);margin-bottom:10px;
+}
+
+/* ========== 作者（双列简介） ========== */
+.author-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.author-card{
+  display:grid;grid-template-columns:60px 1fr;gap:16px;
+  background:var(--bg-card);border:1px solid var(--line);border-radius:14px;padding:20px;
+  transition:.24s;
+}
+.author-card:hover{border-color:rgba(62,166,255,.45)}
+.author-card .avatar{width:60px;height:60px;font-size:21px}
+.author-card h3{font-size:16.5px;margin-bottom:3px}
+.author-card .field{font-size:12.5px;color:var(--neon);margin-bottom:7px}
+.author-card p{font-size:13.2px;color:var(--txt-dim)}
+.author-nums{display:flex;gap:14px;margin-top:9px;font-size:12px;color:#8ea0b8}
+.author-nums b{color:var(--txt)}
+
+/* ========== 关键词解析（深度） ========== */
+.analysis{
+  background:var(--bg-card);border:1px solid var(--line);border-radius:16px;padding:clamp(22px,3vw,38px);
+}
+.analysis h3{font-size:19px;margin:22px 0 10px;color:var(--neon)}
+.analysis h3:first-of-type{margin-top:6px}
+.analysis p{font-size:14.6px;color:#c1ccdc;margin-bottom:12px}
+.analysis p b{color:var(--txt)}
+
+/* ========== 榜单/评价 ========== */
+.rank-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.rank-card{background:var(--bg-card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.rank-card h3{font-size:15.5px;margin-bottom:14px;display:flex;align-items:center;gap:8px}
+.rank-card h3::before{content:"";width:4px;height:16px;border-radius:2px;background:var(--neon)}
+.rank-row{
+  display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px dashed rgba(255,255,255,.07);
+  font-size:13.4px;
+}
+.rank-row:last-child{border-bottom:none}
+.rank-row .pos{width:20px;color:var(--txt-dim);font-weight:800;font-family:Georgia,serif}
+.rank-row:nth-child(2) .pos{color:var(--accent)}
+.rank-row .rt{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rank-row .rv{color:var(--neon);font-size:12.5px}
+
+/* 双列评论 */
+.review-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.review{
+  background:var(--bg-soft);border:1px solid var(--line);border-radius:13px;padding:18px;
+}
+.review-head{display:flex;align-items:center;gap:10px;margin-bottom:9px}
+.review-head b{font-size:13.8px}
+.review-head span{font-size:11.5px;color:var(--txt-dim)}
+.stars{color:var(--accent);font-size:12.5px;letter-spacing:2px;margin-bottom:8px}
+.review p{font-size:13.4px;color:#b9c5d8}
+
+/* ========== FAQ ========== */
+.faq-wrap{display:flex;flex-direction:column;gap:10px}
+details{
+  background:var(--bg-card);border:1px solid var(--line);border-radius:11px;
+  padding:0 18px;transition:.2s;
+}
+details[open]{border-color:rgba(0,224,160,.4)}
+summary{
+  cursor:pointer;list-style:none;padding:15px 0;font-weight:700;font-size:15px;
+  display:flex;justify-content:space-between;gap:12px;align-items:center;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--neon);font-size:20px;font-weight:400;transition:.2s}
+details[open] summary::after{content:"−"}
+details p{padding-bottom:16px;font-size:13.8px;color:var(--txt-dim)}
+
+/* ========== 动态 ========== */
+.news-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.news-card{
+  background:rgba(255,255,255,.035);border:1px solid var(--line);border-radius:12px;padding:18px;
+}
+.news-card .date{font-size:12px;color:var(--neon);letter-spacing:1px;margin-bottom:8px}
+.news-card h3{font-size:15px;margin-bottom:7px}
+.news-card p{font-size:13px;color:var(--txt-dim)}
+
+/* ========== 合作墙 ========== */
+.partner-wall{
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;
+}
+.partner{
+  background:rgba(255,255,255,.03);border:1px dashed var(--line);border-radius:10px;
+  padding:18px 10px;text-align:center;font-size:13.5px;color:#a9b7cb;transition:.2s;
+}
+.partner:hover{border-style:solid;border-color:rgba(0,224,160,.4);color:var(--neon)}
+
+/* ========== 页脚 ========== */
+footer.site-foot{
+  background:#080d16;border-top:1px solid var(--line);padding:48px 0 26px;margin-top:20px;
+}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:32px}
+.foot-brand p{font-size:13.4px;color:var(--txt-dim);margin-top:12px;max-width:320px}
+.foot-col h4{font-size:14px;margin-bottom:14px;color:var(--txt)}
+.foot-col ul{display:flex;flex-direction:column;gap:9px}
+.foot-col a{font-size:13.3px;color:var(--txt-dim);transition:.2s}
+.foot-col a:hover{color:var(--neon)}
+.foot-bottom{
+  margin-top:34px;padding-top:20px;border-top:1px solid var(--line);
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
+  font-size:12.6px;color:#6f7f96;
+}
+
+/* ========== 回到顶部 ========== */
+#backTop{
+  position:fixed;right:22px;bottom:26px;z-index:90;
+  width:44px;height:44px;border-radius:50%;
+  background:var(--neon);color:#04140e;font-size:19px;font-weight:800;
+  display:none;place-items:center;
+  box-shadow:0 10px 26px rgba(0,224,160,.35);
+}
+#backTop.show{display:grid}
+
+/* ========== Toast & 弹窗 ========== */
+#toast{
+  position:fixed;left:50%;bottom:40px;transform:translate(-50%,20px);
+  background:#0b1a18;border:1px solid rgba(0,224,160,.5);color:#7ff5cd;
+  padding:11px 22px;border-radius:10px;font-size:13.6px;z-index:200;
+  opacity:0;pointer-events:none;transition:.3s;white-space:nowrap;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(4,8,14,.72);backdrop-filter:blur(4px);
+  z-index:150;display:none;place-items:center;padding:20px;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:var(--bg-card);border:1px solid rgba(0,224,160,.35);border-radius:16px;
+  padding:26px;width:min(460px,100%);max-height:86vh;overflow:auto;
+}
+.modal h3{font-size:18px;margin-bottom:12px}
+.modal p{font-size:13.8px;color:var(--txt-dim);margin-bottom:16px}
+.modal textarea,.modal input{
+  width:100%;background:var(--bg-soft);border:1px solid var(--line);border-radius:9px;
+  color:var(--txt);padding:10px 12px;font-size:13.5px;font-family:inherit;outline:none;margin-bottom:12px;
+}
+.modal textarea{min-height:96px;resize:vertical}
+.modal textarea:focus,.modal input:focus{border-color:rgba(0,224,160,.55)}
+.modal-actions{display:flex;gap:10px;justify-content:flex-end}
+
+/* ========== 搜索反馈 ========== */
+#searchHint{
+  display:none;margin-top:10px;font-size:13px;color:var(--accent);
+  background:rgba(255,209,102,.08);border:1px solid rgba(255,209,102,.28);
+  padding:9px 14px;border-radius:9px;
+}
+#searchHint.show{display:block}
+
+/* ========== 响应式 ========== */
+@media(max-width:980px){
+  .hero-inner{grid-template-columns:1fr;gap:30px}
+  .focus-grid{grid-template-columns:1fr}
+  .topic-grid,.rank-grid,.news-grid{grid-template-columns:1fr 1fr}
+  .partner-wall{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .video-item{grid-template-columns:150px 1fr}
+  .v-actions{grid-column:1/-1;flex-direction:row;flex-wrap:wrap;align-items:center}
+}
+@media(max-width:760px){
+  :root{--head-h:150px}
+  .menu-toggle{display:block;margin-left:auto}
+  nav.main-nav{
+    display:none;order:5;width:100%;margin-left:0;
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:2px;padding-top:8px}
+  .search-box{order:4;width:100%}
+  .search-box input{width:100%}
+  .hero{padding:38px 0 46px}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .author-grid,.review-grid,.topic-grid,.rank-grid,.news-grid,.partner-wall{grid-template-columns:1fr}
+  .video-item{grid-template-columns:1fr}
+  .video-item img{max-width:100%}
+  .foot-grid{grid-template-columns:1fr}
+  .foot-bottom{flex-direction:column}
+  .announce p{white-space:normal}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-top">
+  <div class="announce">
+    <div class="wrap">
+      <span class="tag">官方发布</span>
+      <p>魔车电女4 第四季第 12 集《夜行电车·终章》11 月 29 日 20:00 上线；同步开放“电女创作挑战赛”报名通道。</p>
+      <span class="ann-date">2026.12.01 更新</span>
+    </div>
+  </div>
+
+  <header class="site-head">
+    <div class="wrap head-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark">魔</span>
+        <span class="brand-name">魔车电女4<small>OFFICIAL VIDEO</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="展开导航">☰</button>
+      <nav class="main-nav" id="mainNav">
+        <ul>
+          <li><a href="#watch" class="active">在线看</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#authors">创作者</a></li>
+          <li><a href="#analysis">关键词解析</a></li>
+          <li><a href="#reviews">用户口碑</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </nav>
+      <form class="search-box" id="searchForm">
+        <input type="search" id="searchInput" placeholder="搜索剧集 / 创作者 / 专题" aria-label="站内搜索">
+        <button type="submit">搜索</button>
+      </form>
+    </div>
+  </header>
+</div>
+
+<div id="searchHint"></div>
+
+<main id="top">
+
+  <!-- S2 品牌首屏：6:4 大幅图文 -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <div class="hero-badges">
+          <span class="pill green">官方网站</span>
+          <span class="pill">原创正版</span>
+          <span class="pill gold">高清在线看</span>
+        </div>
+        <h1>魔车电女4</h1>
+        <p class="hero-lead">魔车电女4 官方网站 · 专注都市电动载具与女性骑行者影像的品牌视频平台，为创作者与观众搭建高清、原创、持续运营的内容生态。</p>
+        <p class="hero-intro">作为深耕两轮电动出行垂直领域的品牌，我们以“魔车电女4”系列真实影像记录城市夜骑、通勤日常与改装创作为核心，累计上线 4 季 128 期原创节目。企业团队坚持用户至上与匠心制作，为每一位热爱骑行的创作者提供值得信赖的官方发布阵地与在线观看体验。</p>
+        <div class="hero-actions">
+          <a href="#watch" class="btn btn-primary">▶ 立即在线看</a>
+          <a href="#topics" class="btn btn-ghost">查看专题企划</a>
+          <a href="#authors" class="btn btn-ghost">认识创作者</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>1.86 亿</b><span>累计播放量</span></div>
+          <div class="stat"><b>128 期</b><span>原创正版节目</span></div>
+          <div class="stat"><b>42 万</b><span>社区活跃用户</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="frame">
+          <span class="live-tag">正在热播</span>
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 550'%3E%3Cdefs%3E%3ClinearGradient id='sky' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%230d1b2e'/%3E%3Cstop offset='0.55' stop-color='%23142a44'/%3E%3Cstop offset='1' stop-color='%231d3f5c'/%3E%3C/linearGradient%3E%3ClinearGradient id='road' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23223347'/%3E%3Cstop offset='1' stop-color='%230b1420'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='550' fill='url(%23sky)'/%3E%3Ccircle cx='650' cy='110' r='58' fill='%23ffd166' opacity='0.9'/%3E%3Ccircle cx='650' cy='110' r='96' fill='%23ffd166' opacity='0.14'/%3E%3Crect x='0' y='300' width='800' height='250' fill='url(%23road)'/%3E%3Cg stroke='%2300e0a0' stroke-width='3' opacity='0.55'%3E%3Cline x1='0' y1='392' x2='800' y2='392'/%3E%3Cline x1='0' y1='470' x2='800' y2='470' stroke-dasharray='40 34'/%3E%3C/g%3E%3Cg fill='%23101e30'%3E%3Crect x='40' y='180' width='70' height='130' rx='4'/%3E%3Crect x='128' y='140' width='52' height='170' rx='4'/%3E%3Crect x='198' y='205' width='62' height='105' rx='4'/%3E%3Crect x='290' y='165' width='44' height='145' rx='4'/%3E%3Crect x='500' y='150' width='66' height='160' rx='4'/%3E%3Crect x='586' y='200' width='48' height='110' rx='4'/%3E%3Crect x='700' y='160' width='70' height='150' rx='4'/%3E%3C/g%3E%3Cg fill='%23ffd166' opacity='0.75'%3E%3Crect x='52' y='196' width='12' height='14'/%3E%3Crect x='76' y='196' width='12' height='14'/%3E%3Crect x='52' y='226' width='12' height='14'/%3E%3Crect x='140' y='160' width='11' height='13'/%3E%3Crect x='160' y='160' width='11' height='13'/%3E%3Crect x='212' y='222' width='12' height='14'/%3E%3Crect x='512' y='170' width='12' height='14'/%3E%3Crect x='540' y='170' width='12' height='14'/%3E%3Crect x='712' y='182' width='12' height='14'/%3E%3C/g%3E%3Cg%3E%3Ccircle cx='392' cy='395' r='34' fill='none' stroke='%2300e0a0' stroke-width='6'/%3E%3Ccircle cx='500' cy='395' r='34' fill='none' stroke='%2300e0a0' stroke-width='6'/%3E%3Cpath d='M392 395 L430 340 L500 395' fill='none' stroke='%2300e0a0' stroke-width='7' stroke-linejoin='round'/%3E%3Cpath d='M430 340 L452 322' stroke='%23ffd166' stroke-width='7' stroke-linecap='round'/%3E%3Ccircle cx='456' cy='314' r='10' fill='%23ffd166'/%3E%3C/g%3E%3Cg fill='%2300e0a0' opacity='0.35'%3E%3Ccircle cx='392' cy='395' r='52' fill='none' stroke='%2300e0a0' stroke-width='1.5'/%3E%3Ccircle cx='500' cy='395' r='52' fill='none' stroke='%2300e0a0' stroke-width='1.5'/%3E%3C/g%3E%3C/svg%3E" alt="魔车电女4夜行电车终章主视觉海报" width="800" height="550">
+          <div class="play-hint">
+            <span>第 4 季 · 第 12 集 · 22:14</span>
+            <span>▶ 高清播放</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S3 主内容入口 + 焦点 -->
+  <section class="section" id="watch">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Watch Online</span>
+        <h2>魔车电女4 在线看 · 本周焦点</h2>
+        <p>官方精选正版内容，全部支持高清在线观看。本期焦点聚焦夜骑安全与改装创作，欢迎收藏后慢慢看。</p>
+      </div>
+
+      <div class="focus-grid">
+        <article class="focus-main">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Cdefs%3E%3ClinearGradient id='g1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23071a2b'/%3E%3Cstop offset='1' stop-color='%23173a5c'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='450' fill='url(%23g1)'/%3E%3Cg opacity='0.5' stroke='%233ea6ff' stroke-width='1.4' fill='none'%3E%3Cpath d='M0 360 Q200 300 400 350 T800 330'/%3E%3Cpath d='M0 390 Q220 330 420 380 T800 360'/%3E%3C/g%3E%3Cg%3E%3Crect x='90' y='150' width='620' height='190' rx='22' fill='%230d2438' stroke='%2300e0a0' stroke-width='3'/%3E%3Crect x='120' y='172' width='250' height='146' rx='12' fill='%2300e0a0' opacity='0.16'/%3E%3Crect x='400' y='172' width='282' height='60' rx='10' fill='%233ea6ff' opacity='0.2'/%3E%3Crect x='400' y='248' width='190' height='70' rx='10' fill='%23ffd166' opacity='0.18'/%3E%3C/g%3E%3Ccircle cx='150' cy='360' r='40' fill='%23101828' stroke='%2300e0a0' stroke-width='7'/%3E%3Ccircle cx='650' cy='360' r='40' fill='%23101828' stroke='%2300e0a0' stroke-width='7'/%3E%3Cg fill='%23e8edf6' font-family='sans-serif'%3E%3Ctext x='132' y='238' font-size='30' font-weight='700'%3EE-BIKE%3C/text%3E%3Ctext x='132' y='274' font-size='16' fill='%2300e0a0'%3EMAGIC GIRL 04%3C/text%3E%3C/g%3E%3C/svg%3E" alt="魔车电女4改装电女04号车型夜骑特写" width="800" height="450">
+          <div class="body">
+            <div class="tags">
+              <span class="tag-chip">深度测评</span>
+              <span class="tag-chip">城市探索</span>
+              <span class="tag-chip">夜骑安全</span>
+            </div>
+            <h3>魔车电女4 第 12 集：把 04 号改装车骑进凌晨的高架桥下</h3>
+            <p>本期节目跟随主角“电女 04”穿越城市三座高架桥，实测改装后的灯光系统、避震与续航表现。全程使用专业机位跟拍，包含 6 组夜间对比画面与真实的电量消耗数据，是魔车电女4 在线看重播率最高的一期。</p>
+            <div class="meta-row">
+              <span class="author-mini"><span class="avatar-xs" style="background:linear-gradient(135deg,#00e0a0,#3ea6ff)">夜</span>夜行观察者</span>
+              <span>▶ 214.6 万</span>
+              <span>♥ 8.9 万</span>
+              <span>☆ 3.2 万</span>
+            </div>
+          </div>
+        </article>
+
+        <div class="focus-side">
+          <article class="side-item">
+            <span class="side-num">01</span>
+            <div>
+              <h4>通勤党必看的 6 个充电习惯</h4>
+              <p>魔车电女4 实用技巧特辑：从电池温度到充电时段，逐条拆解真实用车场景。</p>
+            </div>
+          </article>
+          <article class="side-item">
+            <span class="side-num">02</span>
+            <div>
+              <h4>雨天骑行装备清单实拍</h4>
+              <p>防水服、雨披、刹车片……编辑部三人实测 7 天通勤，给出可执行建议。</p>
+            </div>
+          </article>
+          <article class="side-item">
+            <span class="side-num">03</span>
+            <div>
+              <h4>创作者圆桌：女生为什么爱改装</h4>
+              <p>四位女性创作者聊改装审美、安全顾虑与社区里的真实互动。</p>
+            </div>
+          </article>
+          <article class="side-item">
+            <span class="side-num">04</span>
+            <div>
+              <h4>魔车电女4 第三季回顾精选</h4>
+              <p>从胡同慢行到江边夜骑，一页看完第三季的高口碑片段与路线攻略。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S3 视频文字列表 -->
+  <section class="section alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Video List</span>
+        <h2>热门视频 · 精品内容持续更新</h2>
+        <p>以下条目均为魔车电女4 官方发布的高清正版内容，支持在线看、收藏与分享。</p>
+      </div>
+      <div class="video-list">
+
+        <article class="video-item">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 225'%3E%3Crect width='400' height='225' fill='%23142033'/%3E%3Cg stroke='%2300e0a0' stroke-width='2' fill='none' opacity='0.6'%3E%3Cpath d='M20 180 L110 80 L180 150 L250 62 L330 172'/%3E%3C/g%3E%3Cg fill='%233ea6ff'%3E%3Crect x='36' y='120' width='26' height='60' rx='4'/%3E%3Crect x='76' y='92' width='26' height='88' rx='4'/%3E%3Crect x='116' y='140' width='26' height='40' rx='4'/%3E%3C/g%3E%3Ccircle cx='300' cy='80' r='26' fill='%23ffd166' opacity='0.85'/%3E%3C/svg%3E" alt="魔车电女4雨天通勤装备实测封面" width="400" height="225">
+          <div class="v-body">
+            <h3>雨夜通勤实测：3 套防水装备的真实表现</h3>
+            <p>连续 7 天雨天骑行，记录刹车距离、面料透湿与视线遮挡，给出不同预算的选择建议。</p>
+            <div class="tags"><span class="tag-chip">实用技巧</span><span class="tag-chip">日常记录</span></div>
+            <div class="meta-row">
+              <span>夜行观察者</span><span>▶ 86.2 万</span><span>♥ 2.4 万</span><span>☆ 1.1 万</span>
+            </div>
+          </div>
+          <div class="v-actions">
+            <button class="act-btn like-btn">👍 点赞</button>
+            <button class="act-btn heart">♡ 收藏</button>
+            <button class="act-btn share-btn">↗ 分享</button>
+          </div>
+        </article>
+
+        <article class="video-item">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 225'%3E%3Crect width='400' height='225' fill='%231b1526'/%3E%3Cg fill='%23ffd166' opacity='0.25'%3E%3Ccircle cx='90' cy='60' r='40'/%3E%3Ccircle cx='210' cy='50' r='26'/%3E%3Ccircle cx='320' cy='70' r='34'/%3E%3C/g%3E%3Cpath d='M0 190 Q100 155 200 185 T400 175' stroke='%2300e0a0' stroke-width='5' fill='none'/%3E%3Cg fill='%23e8edf6'%3E%3Crect x='120' y='128' width='14' height='30' rx='7'/%3E%3Crect x='146' y='118' width='14' height='40' rx='7'/%3E%3Crect x='172' y='132' width='14' height='26' rx='7'/%3E%3C/g%3E%3C/svg%3E" alt="魔车电女4江边夜骑第一视角封面" width="400" height="225">
+          <div class="v-body">
+            <h3>江边夜骑第一视角：风、桥与 12 公里</h3>
+            <p>沉浸式 POV 记录，配合实时速度与心率数据，适合睡前安静地在线看一遍。</p>
+            <div class="tags"><span class="tag-chip">治愈影像</span><span class="tag-chip">城市探索</span></div>
+            <div class="meta-row">
+              <span>阿栗</span><span>▶ 132.7 万</span><span>♥ 5.6 万</span><span>☆ 2.9 万</span>
+            </div>
+          </div>
+          <div class="v-actions">
+            <button class="act-btn like-btn">👍 点赞</button>
+            <button class="act-btn heart">♡ 收藏</button>
+            <button class="act-btn share-btn">↗ 分享</button>
+          </div>
+        </article>
+
+        <article class="video-item">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 225'%3E%3Crect width='400' height='225' fill='%230f1f1a'/%3E%3Cg stroke='%2300e0a0' stroke-width='3' fill='none'%3E%3Crect x='60' y='70' width='120' height='90' rx='10'/%3E%3Cpath d='M200 100 L280 70 L280 160 L200 130 Z'/%3E%3C/g%3E%3Cg fill='%233ea6ff'%3E%3Ccircle cx='110' cy='115' r='16'/%3E%3Ccircle cx='150' cy='115' r='16'/%3E%3C/g%3E%3Crect x='310' y='60' width='50' height='50' rx='10' fill='%23ffd166' opacity='0.6'/%3E%3C/svg%3E" alt="魔车电女4电池保养教程示意图封面" width="400" height="225">
+          <div class="v-body">
+            <h3>电池保养 12 讲：把续航从 40 公里拉回 55 公里</h3>
+            <p>整理社区用户提问最多的 12 个问题，逐条给出可执行步骤，适合新手长期收藏。</p>
+            <div class="tags"><span class="tag-chip">教程干货</span><span class="tag-chip">知识科普</span></div>
+            <div class="meta-row">
+              <span>老曹修车</span><span>▶ 96.4 万</span><span>♥ 3.8 万</span><span>☆ 2.2 万</span>
+            </div>
+          </div>
+          <div class="v-actions">
+            <button class="act-btn like-btn">👍 点赞</button>
+            <button class="act-btn heart">♡ 收藏</button>
+            <button class="act-btn share-btn">↗ 分享</button>
+          </div>
+        </article>
+
+        <article class="video-item">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 225'%3E%3Crect width='400' height='225' fill='%23211a14'/%3E%3Cg fill='%23ffd166' opacity='0.3'%3E%3Crect x='0' y='150' width='400' height='75'/%3E%3C/g%3E%3Cg stroke='%23ffd166' stroke-width='2' fill='none'%3E%3Cpath d='M40 150 L90 96 L140 140 L200 82 L260 136 L320 90 L370 148'/%3E%3C/g%3E%3Ccircle cx='200' cy='82' r='12' fill='%2300e0a0'/%3E%3C/svg%3E" alt="魔车电女4创作者圆桌访谈现场封面" width="400" height="225">
+          <div class="v-body">
+            <h3>创作者圆桌：改装是表达，安全是底线</h3>
+            <p>四位魔车电女4 签约创作者对谈 46 分钟，聊审美、聊成本、也聊社区里的互相提醒。</p>
+            <div class="tags"><span class="tag-chip">人物访谈</span><span class="tag-chip">兴趣同好</span></div>
+            <div class="meta-row">
+              <span>编辑部</span><span>▶ 64.1 万</span><span>♥ 2.0 万</span><span>☆ 9600</span>
+            </div>
+          </div>
+          <div class="v-actions">
+            <button class="act-btn like-btn">👍 点赞</button>
+            <button class="act-btn heart">♡ 收藏</button>
+            <button class="act-btn share-btn">↗ 分享</button>
+          </div>
+        </article>
+
+        <article class="video-item">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 225'%3E%3Crect width='400' height='225' fill='%23132230'/%3E%3Cg stroke='%2300e0a0' stroke-width='2' opacity='0.5' fill='none'%3E%3Ccircle cx='330' cy='60' r='34'/%3E%3Ccircle cx='330' cy='60' r='52'/%3E%3C/g%3E%3Cg fill='%23e8edf6' opacity='0.8'%3E%3Crect x='48' y='140' width='220' height='12' rx='6'/%3E%3Crect x='48' y='164' width='160' height='10' rx='5'/%3E%3C/g%3E%3Cpath d='M60 90 L110 55 L160 88 L210 50' stroke='%233ea6ff' stroke-width='4' fill='none'/%3E%3C/svg%3E" alt="魔车电女4月度数据榜单封面" width="400" height="225">
+          <div class="v-body">
+            <h3>11 月热度榜解读：哪一期被反复回看</h3>
+            <p>结合播放完成率与收藏率，编辑部给出 11 月数据榜单，并拆解高口碑内容的共同点。</p>
+            <div class="tags"><span class="tag-chip">行业观察</span><span class="tag-chip">数据榜单</span></div>
+            <div class="meta-row">
+              <span>数据小组</span><span>▶ 41.8 万</span><span>♥ 1.3 万</span><span>☆ 8200</span>
+            </div>
+          </div>
+          <div class="v-actions">
+            <button class="act-btn like-btn">👍 点赞</button>
+            <button class="act-btn heart">♡ 收藏</button>
+            <button class="act-btn share-btn">↗ 分享</button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- S4 专题企划 -->
+  <section class="section" id="topics">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Special Series</span>
+        <h2>专题企划 · 魔车电女4 的多元表达</h2>
+        <p>围绕品牌故事、在地文化与创作幕后打造的三个长期企划，均为官方发布、持续更新。</p>
+      </div>
+      <div class="topic-grid">
+
+        <article class="topic-card">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 225'%3E%3Crect width='400' height='225' fill='%230d1a24'/%3E%3Cg stroke='%2300e0a0' stroke-width='2' fill='none' opacity='0.7'%3E%3Cpath d='M0 200 Q100 150 200 190 T400 180'/%3E%3Cpath d='M0 170 Q120 120 220 165 T400 150'/%3E%3C/g%3E%3Cg fill='%233ea6ff' opacity='0.75'%3E%3Crect x='70' y='70' width='40' height='100' rx='6'/%3E%3Crect x='140' y='50' width='40' height='120' rx='6'/%3E%3Crect x='210' y='82' width='40' height='88' rx='6'/%3E%3C/g%3E%3Ccircle cx='320' cy='80' r='30' fill='%23ffd166' opacity='0.55'/%3E%3C/svg%3E" alt="魔车电女4城市十二时辰专题封面" width="400" height="225">
+          <span class="topic-status">● 更新至第 6 期 · 每周三</span>
+          <h3>城市十二时辰</h3>
+          <p>跟随电女 04 号走过清晨菜市场、午后老巷与深夜高架，用镜头记录一座城市在不同时段的呼吸。</p>
+          <ul class="topic-list">
+            <li>05:40 清晨的第一班地铁口</li>
+            <li>14:20 老巷里的修车铺</li>
+            <li>23:10 高架桥下的回声</li>
+          </ul>
+        </article>
+
+        <article class="topic-card">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 225'%3E%3Crect width='400' height='225' fill='%2320151a'/%3E%3Cg fill='%23ff5d73' opacity='0.2'%3E%3Ccircle cx='100' cy='110' r='70'/%3E%3C/g%3E%3Cg fill='none' stroke='%23ffd166' stroke-width='3'%3E%3Crect x='150' y='60' width='120' height='105' rx='10'/%3E%3Cpath d='M180 60 L180 165 M240 60 L240 165'/%3E%3C/g%3E%3Cg stroke='%2300e0a0' stroke-width='3' fill='none'%3E%3Cpath d='M300 80 L340 110 L300 140'/%3E%3C/g%3E%3C/svg%3E" alt="魔车电女4改装美学专题封面" width="400" height="225">
+          <span class="topic-status">● 更新至第 4 期 · 双周更</span>
+          <h3>改装美学计划</h3>
+          <p>把车当成作品。栏目邀请改装创作者拆解配色、材质与灯组方案，强调原创设计与安全规范并行。</p>
+          <ul class="topic-list">
+            <li>低饱和配色如何不显脏</li>
+            <li>灯组改造的三条安全红线</li>
+            <li>预算三千的完整改装清单</li>
+          </ul>
+        </article>
+
+        <article class="topic-card">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 225'%3E%3Crect width='400' height='225' fill='%230f1c2c'/%3E%3Cg fill='%23e8edf6' opacity='0.85'%3E%3Ccircle cx='110' cy='90' r='26'/%3E%3Ccircle cx='200' cy='70' r='20'/%3E%3Ccircle cx='280' cy='98' r='24'/%3E%3C/g%3E%3Cg fill='%2300e0a0' opacity='0.6'%3E%3Crect x='86' y='120' width='48' height='60' rx='8'/%3E%3Crect x='182' y='104' width='36' height='76' rx='8'/%3E%3Crect x='258' y='126' width='44' height='54' rx='8'/%3E%3C/g%3E%3C/svg%3E" alt="魔车电女4创作幕后专题封面" width="400" height="225">
+          <span class="topic-status">● 更新至第 5 期 · 每周五</span>
+          <h3>创作幕后手记</h3>
+          <p>从分镜脚本到现场跟拍，栏目公开魔车电女4 的完整制作流程，欢迎社区创作者投稿参与。</p>
+          <ul class="topic-list">
+            <li>一支 3 分钟短片是怎么拍成的</li>
+            <li>夜间收音的五个小技巧</li>
+            <li>社区投稿作品的剪辑复盘</li>
+          </ul>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- S5 创作者矩阵（双列简介） -->
+  <section class="section alt" id="authors">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Creators</span>
+        <h2>创作者矩阵 · 内容生态的长期建设者</h2>
+        <p>魔车电女4 与多位垂直领域创作者长期合作，他们的作品构成社区最真实的品质底盘。</p>
+      </div>
+      <div class="author-grid">
+
+        <article class="author-card">
+          <div class="avatar" style="background:linear-gradient(135deg,#00e0a0,#3ea6ff)">夜</div>
+          <div>
+            <h3>夜行观察者</h3>
+            <div class="field">擅长：夜骑影像 / 深度测评</div>
+            <p>七年骑行经验，专注夜间拍摄与装备实测。习惯用数据说话，每期节目都附完整测试表格，被社区称为“最较真的夜骑记录者”。</p>
+            <div class="author-nums"><span>作品 <b>46</b></span><span>粉丝 <b>12.8 万</b></span></div>
+          </div>
+        </article>
+
+        <article class="author-card">
+          <div class="avatar" style="background:linear-gradient(135deg,#ffd166,#ff8a5c)">栗</div>
+          <div>
+            <h3>阿栗</h3>
+            <div class="field">擅长：治愈影像 / 城市慢行</div>
+            <p>喜欢把速度降下来，用第一视角记录江边、旧街和巷口的风。她的视频几乎没有解说，却总能让观众安静看完，是社区里口碑极稳的创作者。</p>
+            <div class="author-nums"><span>作品 <b>31</b></span><span>粉丝 <b>9.4 万</b></span></div>
+          </div>
+        </article>
+
+        <article class="author-card">
+          <div class="avatar" style="background:linear-gradient(135deg,#3ea6ff,#8a7dff)">曹</div>
+          <div>
+            <h3>老曹修车</h3>
+            <div class="field">擅长：教程干货 / 维修保养</div>
+            <p>在城东经营一家开了十一年的修车铺。系列教程坚持实拍不剪辑关键步骤，把电池、刹车、线束讲得明明白白，是新手最常收藏的作者。</p>
+            <div class="author-nums"><span>作品 <b>58</b></span><span>粉丝 <b>15.2 万</b></span></div>
+          </div>
+        </article>
+
+        <article class="author-card">
+          <div class="avatar" style="background:linear-gradient(135deg,#ff5d73,#ffd166)">南</div>
+          <div>
+            <h3>南岸小分队</h3>
+            <div class="field">擅长：兴趣同好 / 社群活动</div>
+            <p>由五位女性骑行者组成的小队，每周组织城市探索与安全骑行活动。作品多为群像记录，镜头里有笑声，也有互相提醒的认真。</p>
+            <div class="author-nums"><span>作品 <b>24</b></span><span>粉丝 <b>7.6 万</b></span></div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- S6 榜单 + 关键词解析 -->
+  <section class="section" id="analysis">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Analysis &amp; Ranking</span>
+        <h2>魔车电女4 榜单与关键词深度解析</h2>
+        <p>了解一个品牌，除了看内容，也要看它为什么被反复提起。以下从数据与内容两个维度展开。</p>
+      </div>
+
+      <div class="rank-grid" style="margin-bottom:34px">
+        <div class="rank-card">
+          <h3>热度榜 · 11 月</h3>
+          <div class="rank-row"><span class="pos">1</span><span class="rt">第 12 集 夜行电车终章</span><span class="rv">214.6 万</span></div>
+          <div class="rank-row"><span class="pos">2</span><span class="rt">江边夜骑第一视角</span><span class="rv">132.7 万</span></div>
+          <div class="rank-row"><span class="pos">3</span><span class="rt">电池保养 12 讲</span><span class="rv">96.4 万</span></div>
+          <div class="rank-row"><span class="pos">4</span><span class="rt">雨夜通勤实测</span><span class="rv">86.2 万</span></div>
+          <div class="rank-row"><span class="pos">5</span><span class="rt">创作者圆桌</span><span class="rv">64.1 万</span></div>
+        </div>
+        <div class="rank-card">
+          <h3>新人榜 · 本月</h3>
+          <div class="rank-row"><span class="pos">1</span><span class="rt">清晨六点的配送线</span><span class="rv">+3.1 万粉</span></div>
+          <div class="rank-row"><span class="pos">2</span><span class="rt">旧车翻新记</span><span class="rv">+2.7 万粉</span></div>
+          <div class="rank-row"><span class="pos">3</span><span class="rt">我家的充电角落</span><span class="rv">+2.2 万粉</span></div>
+          <div class="rank-row"><span class="pos">4</span><span class="rt">雨天刹车实验</span><span class="rv">+1.9 万粉</span></div>
+          <div class="rank-row"><span class="pos">5</span><span class="rt">骑行歌单分享</span><span class="rv">+1.5 万粉</span></div>
+        </div>
+        <div class="rank-card">
+          <h3>口碑榜 · 综合评分</h3>
+          <div class="rank-row"><span class="pos">1</span><span class="rt">创作幕后手记</span><span class="rv">9.6</span></div>
+          <div class="rank-row"><span class="pos">2</span><span class="rt">城市十二时辰</span><span class="rv">9.4</span></div>
+          <div class="rank-row"><span class="pos">3</span><span class="rt">改装美学计划</span><span class="rv">9.2</span></div>
+          <div class="rank-row"><span class="pos">4</span><span class="rt">电池保养 12 讲</span><span class="rv">9.1</span></div>
+          <div class="rank-row"><span class="pos">5</span><span class="rt">创作者圆桌</span><span class="rv">8.9</span></div>
+        </div>
+      </div>
+
+      <div class="analysis">
+        <h3>一、魔车电女4 是什么：一个垂直领域的视频品牌</h3>
+        <p>魔车电女4 并不是一个孤立的片名，而是一个围绕城市电动载具与女性骑行者展开的长期视频品牌。它由企业内容团队持续运营，四季节目的结构各不相同：第一季立足街头观察，第二季转向改装与审美，第三季开始把镜头交给社区创作者，第四季则把“在线看”作为核心体验来设计。对观众而言，搜索魔车电女4 在线看，最终落到的是一个有官方网站、有更新节奏、有创作者名录的内容生态，而不是零散的片段集合。</p>
+        <p>从品牌视角看，魔车电女4 的价值在于把“专业”与“真实”放在同一画面里。专业体现在机位、收音与数据标注，真实体现在每期节目都保留失败片段、绕路过程和真实电量。这种组合让品牌在垂直领域建立起口碑，也让“值得信赖”不再是一句口号，而是可以被逐帧检验的制作标准。</p>
+
+        <h3>二、为什么“魔车电女4 在线看”成为高频搜索</h3>
+        <p>观众的需求其实很朴素：找到高清、正版、能连续看的入口。魔车电女4 官方网站把四季内容按主题重新索引，既有按集数排列的完整片单，也有按“夜骑”“改装”“通勤”“幕后”划分的专题入口。对于习惯先看榜单再决定点开的用户，热度榜与口碑榜提供了第二条路径；对于想长期跟进的用户，创作者矩阵与更新日志则解决了“下一期什么时候来”的焦虑。</p>
+        <p>另一个被反复提及的点是画质与稳定。企业团队为夜间场景单独配置了低照度拍摄方案，成片统一以高清规格上线，观众在不同设备上都能得到一致的观看体验。这也是“高清”“专业”这类关键词能自然融入页面而不显得堆砌的原因——它们指向具体的制作动作。</p>
+
+        <h3>三、内容生态如何持续运营：创作者、社区与投稿</h3>
+        <p>一个视频品牌能否长期成立，取决于它是否愿意把话筒递出去。魔车电女4 从第三季开始设立投稿入口，社区创作者可以把骑行记录、改装过程或城市观察提交给编辑部，通过审核后进入官方片单。为了让投稿不只是“上传”，团队还提供了脚本灵感、标题建议与剪辑思路的辅助文档，并在每月的创作者圆桌上公开复盘。</p>
+        <p>社区活力同样来自细节：评论区会认真讨论刹车距离，也会互相提醒夜间开灯；专题企划会标注更新状态，让等待变得可预期；合作品牌与线下活动则把线上内容延伸到真实的城市街道。对品牌而言，这些动作共同构成了“用户至上”的具体注脚，也让魔车电女4 的影响力从播放量扩展到生活方式层面。</p>
+
+        <h3>四、如何更好地在线看：给新观众的三个建议</h3>
+        <p>第一，先从专题企划进入。三个专题的篇幅适中，能在半小时内建立对品牌调性的基本认知。第二，善用榜单与标签。热度榜适合快速筛选，口碑榜适合找长尾好内容，标签则能把你带到具体场景。第三，收藏而不是只看一次。魔车电女4 的很多细节藏在回看里，比如同一路段不同季节的光线变化，或者改装前后同一弯道的姿态差异。</p>
+        <p>作为官方网站，我们会持续维护片单的完整性与播放的稳定性，也欢迎观众通过反馈入口告诉我们哪一期需要补充字幕、哪一段音轨需要调整。品牌故事不是写出来的，是在一次次观看与讨论中被共同完成的。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- S6 用户评价（双列短评） -->
+  <section class="section alt" id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Community Voice</span>
+        <h2>用户口碑 · 来自社区的真实声音</h2>
+        <p>以下评价来自魔车电女4 官方网站社区，未经修饰，保留原始语气。</p>
+      </div>
+      <div class="review-grid">
+
+        <article class="review">
+          <div class="review-head"><span class="avatar-xs" style="background:linear-gradient(135deg,#00e0a0,#3ea6ff)">林</span><b>林间小路</b><span>2026-11-30</span></div>
+          <div class="stars">★★★★★</div>
+          <p>第一次完整看完一季，最大的感受是“不糊弄”。电池那期我照着做，续航真的回来了七八公里，评论区还有人补充了自己车型的差异，挺暖的。</p>
+        </article>
+
+        <article class="review">
+          <div class="review-head"><span class="avatar-xs" style="background:linear-gradient(135deg,#ffd166,#ff8a5c)">陈</span><b>陈小满</b><span>2026-11-29</span></div>
+          <div class="stars">★★★★☆</div>
+          <p>画质没得说，夜戏很干净。扣一星是因为有几集字幕出得慢了点，希望能快一些。整体还是值得收藏的，已经存了三期。</p>
+        </article>
+
+        <article class="review">
+          <div class="review-head"><span class="avatar-xs" style="background:linear-gradient(135deg,#3ea6ff,#8a7dff)">周</span><b>周末骑手</b><span>2026-11-27</span></div>
+          <div class="stars">★★★★★</div>
+          <p>作为刚入坑的人，最怕看那种只讲参数的测评。这里的节目会告诉你为什么这么做，失败的部分也放出来，看完心里有底。</p>
+        </article>
+
+        <article class="review">
+          <div class="review-head"><span class="avatar-xs" style="background:linear-gradient(135deg,#ff5d73,#ffd166)">柚</span><b>柚子不加冰</b><span>2026-11-25</span></div>
+          <div class="stars">★★★★★</div>
+          <p>江边夜骑那期我看了三遍，第二遍关掉声音只看画面，第三遍才注意到速度数据。这种可以反复看的内容不多，希望继续做。</p>
+        </article>
+
+        <article class="review">
+          <div class="review-head"><span class="avatar-xs" style="background:linear-gradient(135deg,#00e0a0,#ffd166)">老</span><b>老周不赶路</b><span>2026-11-23</span></div>
+          <div class="stars">★★★★☆</div>
+          <p>内容不错，专题分类也清楚。建议增加按车型筛选的功能，我骑的是老款，有些改装方案对不上。总体是值得信赖的官方站。</p>
+        </article>
+
+        <article class="review">
+          <div class="review-head"><span class="avatar-xs" style="background:linear-gradient(135deg,#8a7dff,#3ea6ff)">半</span><b>半盏灯</b><span>2026-11-20</span></div>
+          <div class="stars">★★★★★</div>
+          <p>投稿过一期，编辑给的建议很具体，不是那种模板回复。后来成片上线，评论里有人问我路线，那一刻觉得这个社区是真在运转的。</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- S7 企业动态 + 合作墙 -->
+  <section class="section">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">News &amp; Partners</span>
+        <h2>企业动态与合作伙伴</h2>
+        <p>官方发布的最新进展，以及与我们一起推动内容生态的伙伴。</p>
+      </div>
+      <div class="news-grid" style="margin-bottom:32px">
+        <article class="news-card">
+          <div class="date">2026 / 11 / 29</div>
+          <h3>第四季第 12 集正式上线</h3>
+          <p>《夜行电车·终章》高清版已发布，同步开放弹幕与收藏功能，欢迎在线看。</p>
+        </article>
+        <article class="news-card">
+          <div class="date">2026 / 11 / 21</div>
+          <h3>电女创作挑战赛开启报名</h3>
+          <p>面向社区创作者征集三分钟以内的城市骑行短片，报名入口已在投稿页开放。</p>
+        </article>
+        <article class="news-card">
+          <div class="date">2026 / 11 / 12</div>
+          <h3>官方网站片单完成重构</h3>
+          <p>四季共 128 期节目按主题与季数双维度重新索引，检索与播放速度同步优化。</p>
+        </article>
+      </div>
+      <div class="partner-wall">
+        <div class="partner">晨光电池实验室</div>
+        <div class="partner">南岸骑行社群</div>
+        <div class="partner">城市影像合作社</div>
+        <div class="partner">声场录音工作室</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S7 FAQ -->
+  <section class="section alt" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>常见问题 · 关于在线看与投稿</h2>
+        <p>如果你还有其他疑问，可通过页面底部的反馈入口联系我们。</p>
+      </div>
+      <div class="faq-wrap">
+        <details open>
+          <summary>魔车电女4 在线看需要注册账号吗？</summary>
+          <p>基础观看无需注册。收藏片单、参与评论与投稿需要登录社区账号，注册免费，登录后可同步收藏与观看记录。</p>
+        </details>
+        <details>
+          <summary>目前一共上线了多少期节目？</summary>
+          <p>截至 2026 年 12 月 1 日，四季累计上线 128 期原创节目，另有三个专题企划持续更新。</p>
+        </details>
+        <details>
+          <summary>投稿作品有什么要求？</summary>
+          <p>需为原创、无水印、时长不超过 15 分钟，画面清晰度建议 1080p 及以上。题材需与城市骑行、电动车使用或相关生活方式相关。</p>
+        </details>
+        <details>
+          <summary>为什么同一期节目在不同设备上画质不同？</summary>
+          <p>播放器会根据网络状况自动调整码率。如果希望稳定高清，可在网络良好时手动选择清晰度，或在设置中锁定画质。</p>
+        </details>
+        <details>
+          <summary>可以在评论区提出问题吗？</summary>
+          <p>可以。每期节目下方都有讨论区，编辑与创作者会定期回复高频问题，优质提问也会被整理进教程类节目。</p>
+        </details>
+        <details>
+          <summary>合作与商务咨询怎么联系？</summary>
+          <p>请通过页面底部的联系邮箱说明合作类型与需求，我们会在三个工作日内回复。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="brand">
+          <span class="brand-mark">魔</span>
+          <span class="brand-name">魔车电女4<small>OFFICIAL VIDEO</small></span>
+        </div>
+        <p>魔车电女4 官方网站 · 专注城市电动载具与女性骑行者影像的原创视频品牌，持续为创作者与观众提供高清、正版、值得信赖的在线看体验。</p>
+      </div>
+      <div class="foot-col">
+        <h4>内容入口</h4>
+        <ul>
+          <li><a href="#watch">在线看片单</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#authors">创作者名录</a></li>
+          <li><a href="#analysis">数据榜单</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>关于品牌</h4>
+        <ul>
+          <li><a href="#analysis">品牌故事</a></li>
+          <li><a href="#reviews">用户口碑</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#topics">投稿与活动</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>联系我们</h4>
+        <ul>
+          <li><a href="#" class="contact-btn">反馈与建议</a></li>
+          <li><a href="#" class="contact-btn">商务合作咨询</a></li>
+          <li><a href="#" class="contact-btn">投稿入口</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 魔车电女4 官方网站 · 版权所有 · 持续运营中</span>
+      <span>内容均为原创正版 · 高清在线看 · 企业级内容生态</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" aria-label="回到顶部">↑</button>
+
+<div id="toast"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" id="modalBox">
+    <h3 id="modalTitle">标题</h3>
+    <p id="modalDesc">描述</p>
+    <textarea id="modalInput" placeholder="请输入内容……"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="modalClose">取消</button>
+      <button class="btn btn-primary" id="modalSubmit">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(menuToggle && mainNav){
+    menuToggle.addEventListener('click', function(){
+      mainNav.classList.toggle('open');
+      menuToggle.setAttribute('aria-label', mainNav.classList.contains('open') ? '收起导航' : '展开导航');
+    });
+    mainNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){ mainNav.classList.remove('open'); }
+    });
+  }
+
+  /* 搜索反馈 */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  var searchHint = document.getElementById('searchHint');
+  if(searchForm){
+    searchForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var kw = (searchInput.value || '').trim();
+      if(!kw){
+        toast('请输入关键词再搜索');
+        return;
+      }
+      /* 就地筛选视频条目 */
+      var items = document.querySelectorAll('.video-item');
+      var hit = 0;
+      items.forEach(function(item){
+        var text = item.textContent || '';
+        var match = text.indexOf(kw) > -1;
+        item.style.display = match ? '' : 'none';
+        if(match) hit++;
+      });
+      searchHint.classList.add('show');
+      if(hit > 0){
+        searchHint.textContent = '已筛选到 ' + hit + ' 条与“' + kw + '”相关的视频内容，其它条目已暂时隐藏。清空搜索框后重新搜索可恢复全部。';
+      }else{
+        searchHint.textContent = '没有匹配“' + kw + '”的视频条目，已恢复显示全部内容，可尝试“夜骑”“改装”“电池”等关键词。';
+        items.forEach(function(item){ item.style.display = ''; });
+      }
+      if(hit === 0){
+        items.forEach(function(item){ item.style.display = ''; });
+      }
+    });
+    searchInput.addEventListener('input', function(){
+      if(!searchInput.value.trim()){
+        document.querySelectorAll('.video-item').forEach(function(item){ item.style.display = ''; });
+        searchHint.classList.remove('show');
+      }
+    });
+  }
+
+  /* 点赞 +1/-1 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base = 0;
+    btn.addEventListener('click', function(){
+      btn.classList.toggle('on');
+      if(btn.classList.contains('on')){
+        toast('已点赞，感谢支持原创内容');
+      }else{
+        toast('已取消点赞');
+      }
+    });
+  });
+
+  /* 收藏切换 */
+  document.querySelectorAll('.heart').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      btn.classList.toggle('on');
+      if(btn.classList.contains('on')){
+        btn.textContent = '♥ 已收藏';
+        toast('已加入收藏，可在个人片单查看');
+      }else{
+        btn.textContent = '♡ 收藏';
+        toast('已取消收藏');
+      }
+    });
+  });
+
+  /* 分享：复制链接 */
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = '魔车电女4 官方高清在线看';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          toast('分享文案已复制，可粘贴给好友');
+        }).catch(function(){
+          toast('分享文案：' + text);
+        });
+      }else{
+        toast('分享文案：' + text);
+      }
+    });
+  });
+
+  /* 弹窗：反馈 / 投稿 / 合作 */
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalDesc = document.getElementById('modalDesc');
+  var modalInput = document.getElementById('modalInput');
+  var modalClose = document.getElementById('modalClose');
+  var modalSubmit = document.getElementById('modalSubmit');
+
+  function openModal(title, desc, placeholder){
+    modalTitle.textContent = title;
+    modalDesc.textContent = desc;
+    modalInput.value = '';
+    modalInput.placeholder = placeholder || '请输入内容……';
+    modalMask.classList.add('show');
+    setTimeout(function(){ modalInput.focus(); }, 60);
+  }
+  function closeModal(){ modalMask.classList.remove('show'); }
+
+  document.querySelectorAll('.contact-btn').forEach(function(btn){
+    btn.addEventListener('click', function(e){
+      e.preventDefault();
+      var label = btn.textContent.trim();
+      if(label.indexOf('反馈') > -1){
+        openModal('反馈与建议', '告诉我们哪一期需要补充字幕，或哪段体验需要优化。', '请描述你遇到的问题或建议……');
+      }else if(label.indexOf('投稿') > -1){
+        openModal('投稿入口', '提交原创城市骑行短片，请附作品简介与联系方式。', '作品简介、时长与联系方式……');
+      }else{
+        openModal('商务合作咨询', '请说明合作类型、品牌与预期时间，我们会在三个工作日内回复。', '合作类型与需求说明……');
+      }
+    });
+  });
+
+  if(modalClose) modalClose.addEventListener('click', closeModal);
+  if(modalMask){
+    modalMask.addEventListener('click', function(e){
+      if(e.target === modalMask) closeModal();
+    });
+  }
+  if(modalSubmit){
+    modalSubmit.addEventListener('click', function(){
+      var v = (modalInput.value || '').trim();
+      if(!v){ toast('请先填写内容再提交'); return; }
+      closeModal();
+      toast('已收到，感谢你的参与');
+    });
+  }
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModal();
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ backTop.classList.add('show'); }
+    else{ backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.main-nav a'));
+  navLinks.forEach(function(a){
+    a.addEventListener('click', function(){
+      navLinks.forEach(function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+})();
+</script>
+</body>
+  </html>
